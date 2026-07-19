@@ -73,6 +73,7 @@ Expected result:
 An error message should be displayed on the screen. 
 
 | TC-08 | Password minimum length validation
+Steps to reproduce
 1. Navigate to https://qa-assessment.pages.dev/
 2. Fill in all mandatory fields with valid data
 3. Fill in the Password field with low number of symbols (e.g., "12", "@123")
@@ -82,6 +83,7 @@ Expected result:
 An error message should be displayed on the screen. 
 
 | TC-09 | Password and Confirm Password fields mismatch
+Steps to reproduce
 1. Navigate to https://qa-assessment.pages.dev/
 2. Fill in all mandatory fields with valid data
 3. Fill in the Password field with a specific valid data(e.g., "12345678@test")
@@ -92,6 +94,7 @@ Expected result:
 An error message should be displayed on the screen. 
 
 | TC-10 | Phone Number maximum length restriction
+Steps to reproduce
 1. Navigate to https://qa-assessment.pages.dev/
 2. Enter a phone number consisting of more than 10 digits
 3. Click 'Submit'button
@@ -100,6 +103,7 @@ Expected result:
 An error message should be displayed on the screen. 
 
 | TC-11 | Non-numeric input in Phone Number field
+Steps to reproduce
 1. Navigate to https://qa-assessment.pages.dev/
 2. Attempt to type letters or special symbols into the Phone Number field
 3. Click 'Submit'button
@@ -108,12 +112,148 @@ Expected result:
 An error message should be displayed on the screen. 
 
 | TC-12 | Invalid URLs for LinkedIn and GitHub profiles
+Steps to reproduce
 1. Navigate to https://qa-assessment.pages.dev/
 2. Enter plain text or an invalid URL format (e.g., "test-test") into the LinkedIn or GitHub fields
 3. Click 'Submit'button
 
 Expected result: 
 An error message should be displayed on the screen. 
+
+
+## 2. Defect Report (Bug Logs)
+
+| BUG-001 | Confirm Password fields exposes the password
+Severity: High
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Fill in all mandatory fields 
+3. Fill in Confirm Password field with valid data
+
+Expected result: 
+The password filled should be visible as a special sign as "*" instead of the actual password. 
+
+Actual result:
+The password filled is directly visible. 
+
+| BUG-002 | Date ofBirth field - space required between "of" and "Birth"
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Date ofBirth field
+
+Expected result: 
+Date of Birth field should be written properly as given. 
+
+Actual result:
+Date ofBirth field is written without a space between "of" and "Birth"
+
+| BUG-003 | Linkedin field is mandatory, not optional
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Fill in all mandatory fields with valid data
+3. Leave Linkedin URL blank
+
+Expected result: 
+The system should allow the user to complete the submission. 
+
+Actual result: 
+The system displays an error message that the Linkedin URL field is mandatory to complete submission
+
+| BUG-004 | Address field - missing letter "n" in word "optioal"
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Address field
+
+Expected result: 
+Address (optioal) - should be "optional" 
+
+Actual result: 
+Address (optioal) - "n" letter is missing
+
+| BUG-005 | Date of Birth dropdown - a future date is possible to select
+Severity: High
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Date of Birth field
+3. Select the dropdown menu
+
+Expected result: 
+User should not be allowed to select a future date.
+
+Actual result: 
+User is allowed to select a future date. 
+
+| BUG-006 | First Name field - no letter/signs limit set
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to First name field
+3. Try to enter 50+ letters/signs
+
+Expected result: 
+User should be limited to maximum 50 signs. 
+
+Actual result: 
+User is not being limited to 50 sings. 
+
+| BUG-007 | Last Name field - no letter/signs limit set
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Last name field
+3. Try to enter 50+ letters/signs
+
+Expected result: 
+User should be limited to maximum 50 signs. 
+
+Actual result: 
+User is not being limited to 50 sings. 
+
+| BUG-008 | Email field - no letter/signs limit set
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Email field
+3. Try to enter 50+ letters/signs
+
+Expected result: 
+User should be limited to maximum 50 signs. 
+
+Actual result: 
+User is not being limited to 50 sings. 
+
+| BUG-009 | Password field - no letter/signs limit set
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Password field
+3. Try to enter 50+ letters/signs
+
+Expected result: 
+User should be limited to maximum 50 signs. 
+
+Actual result: 
+User is not being limited to 50 sings. 
+
+| BUG-010 | Confirm Password field - no letter/signs limit set
+Severity: Low
+Steps to reproduce
+1. Navigate to https://qa-assessment.pages.dev/
+2. Navigate to Confirm Password field
+3. Try to enter 50+ letters/signs
+
+Expected result: 
+User should be limited to maximum 50 signs. 
+
+Actual result: 
+User is not being limited to 50 sings. 
+
+
+
+
 
 
 
