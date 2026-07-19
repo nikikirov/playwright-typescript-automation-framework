@@ -115,6 +115,5 @@ An error message should be displayed on the screen.
 Expected result: 
 An error message should be displayed on the screen. 
 
-| TC-13 | Invalid URLs for LinkedIn and GitHub profiles
 
 
