@@ -140,7 +140,7 @@ The password filled is directly visible.
 Severity: Low
 Steps to reproduce
 1. Navigate to https://qa-assessment.pages.dev/
-2. Navigate to Date ofBirth field
+2. Navigate to Date of Birth field
 
 Expected result: 
 Date of Birth field should be written properly as given. 
